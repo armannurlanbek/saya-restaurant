@@ -1,0 +1,21 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor / local tooling
+.claude/
+.vscode/
+.idea/
+
+# Generated ad media (heavy binaries — keep out of the repo)
+ad/*.mp4
+ad/*.gif
+
+# Node (if project later migrates to React/shadcn)
+node_modules/
+dist/
+build/
+*.log
+npm-debug.log*
+.env
+.env.local

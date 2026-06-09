@@ -1,0 +1,74 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Manrope:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{--porcelain:#F6F2EB;--cream:#FBF9F4;--ink:#1A1714;--muted:#7A7066;--jade:#5E7C6B;--jadeDeep:#3E5A4C;--brass:#A8884E;}
+  *{margin:0;padding:0;box-sizing:border-box;}
+  .frame{width:1080px;height:1920px;position:relative;overflow:hidden;background:var(--ink);}
+  .serif{font-family:'Cormorant Garamond',serif;}
+  .sans{font-family:'Manrope',sans-serif;}
+  .kicker{font-family:'Manrope',sans-serif;letter-spacing:.32em;text-transform:uppercase;font-weight:500;}
+  .hair{height:1px;background:linear-gradient(to right,transparent,rgba(168,136,78,.7),transparent);}
+
+  /* COVER */
+  #cover .bg{position:absolute;inset:0;background:#000 url('https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1400&q=80') center/cover;}
+  #cover .ov{position:absolute;inset:0;background:linear-gradient(to top,rgba(20,19,16,.92) 6%,rgba(20,19,16,.45) 42%,rgba(20,19,16,.55) 100%);}
+  #cover .c{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:0 90px;}
+  #cover .k{color:var(--brass);font-size:30px;}
+  #cover h1{font-family:'Cormorant Garamond',serif;color:var(--cream);font-size:300px;font-weight:500;line-height:.9;letter-spacing:.06em;margin:30px 0 6px;}
+  #cover .tag{font-family:'Cormorant Garamond',serif;font-style:italic;color:var(--cream);font-size:78px;font-weight:400;line-height:1.12;opacity:.96;}
+  #cover .bottom{position:absolute;left:0;right:0;bottom:120px;text-align:center;}
+  #cover .bottom .hair{width:300px;margin:0 auto 28px;}
+  #cover .bottom p{color:rgba(251,249,244,.82);font-size:28px;}
+
+  /* CTA */
+  #cta{background:var(--ink);}
+  #cta .c{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:0 96px;}
+  #cta .k{color:var(--brass);font-size:30px;}
+  #cta .name{font-family:'Cormorant Garamond',serif;color:var(--cream);font-size:120px;letter-spacing:.22em;font-weight:500;margin-bottom:18px;}
+  #cta .hair{width:360px;margin:14px auto 40px;}
+  #cta h2{font-family:'Cormorant Garamond',serif;color:var(--cream);font-size:128px;font-weight:500;line-height:.98;}
+  #cta .det{margin-top:54px;color:rgba(251,249,244,.78);font-size:34px;line-height:1.9;font-weight:300;}
+  #cta .det b{color:var(--brass);font-weight:500;letter-spacing:.06em;}
+  #cta .pill{display:inline-block;margin-top:54px;background:var(--brass);color:var(--cream);
+    font-family:'Manrope',sans-serif;letter-spacing:.22em;text-transform:uppercase;font-weight:600;font-size:30px;
+    padding:26px 56px;border-radius:999px;}
+  #cta .ig{margin-top:40px;color:rgba(251,249,244,.6);font-size:30px;letter-spacing:.1em;}
+  #cta .corner{position:absolute;width:120px;height:120px;border-color:rgba(168,136,78,.5);}
+  #cta .tl{top:70px;left:70px;border-top:1px solid;border-left:1px solid;}
+  #cta .br{bottom:70px;right:70px;border-bottom:1px solid;border-right:1px solid;}
+</style></head>
+<body>
+
+<section class="frame" id="cover">
+  <div class="bg"></div><div class="ov"></div>
+  <div class="c">
+    <p class="k">Pan-Asian dining · Астана</p>
+    <h1>SAÝA</h1>
+    <p class="tag">Где Восток<br>встречает тишину</p>
+  </div>
+  <div class="bottom">
+    <div class="hair"></div>
+    <p class="kicker" style="font-size:26px;color:rgba(251,249,244,.8)">Авторская паназиатская кухня</p>
+  </div>
+</section>
+
+<section class="frame" id="cta">
+  <div class="corner tl"></div><div class="corner br"></div>
+  <div class="c">
+    <p class="name serif">SAÝA</p>
+    <div class="hair"></div>
+    <p class="k kicker">Бронирование</p>
+    <h2>Забронируйте<br>стол</h2>
+    <div class="det">
+      <b>пр. Мангилик Ел, 55</b> · Астана<br>
+      Пн–Чт 12:00–23:00 · Пт–Вс 12:00–00:00<br>
+      +7 (7172) 55-00-00
+    </div>
+    <div class="pill">Забронировать онлайн · saya.kz</div>
+    <p class="ig">@saya</p>
+  </div>
+</section>
+
+</body></html>
